@@ -1,20 +1,20 @@
 {
-  "name": "cek_host",
-  "package": "cek-host",
-  "version": "1.0.0",
-  "title": "مكتبة cek_host — مكتبة cek_host للغة APL للغة APL",
-  "description": "مكتبة cek_host للغة APL. كلمات عربية للغة APL تلف حزمة cek_host.",
-  "entry": "cek_host_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cek-host"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cek_host"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cek_host"
+ "name": "cek_host",
+ "package": "cek-host",
+ "version": "1.0.0",
+ "title": "مكتبة cek_host للغة APL",
+ "description": "مكتبة cek_host للغة APL. كلمات عربية للغة APL تلف حزمة cek_host.",
+ "entry": "cek_host_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cek-host"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cek_host"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cek_host"
 }
